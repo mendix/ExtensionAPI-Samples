@@ -204,7 +204,6 @@
 | interface [IStringTemplateParameterValue](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/IStringTemplateParameterValue.md) |  |
 | interface [ISubtract](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/ISubtract.md) |  |
 | interface [ITail](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/ITail.md) |  |
-| interface [ITestflow](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/ITestflow.md) |  |
 | interface [IUnion](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/IUnion.md) |  |
 | interface [IVariable](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/IVariable.md) |  |
 | record [MicroflowReturnValue](./Mendix.StudioPro.ExtensionsAPI.Model.Microflows/MicroflowReturnValue.md) |  |
